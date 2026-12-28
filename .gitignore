@@ -1,0 +1,12 @@
+# Build output
+/dist/
+/build/
+/out/
+*.iso
+*.img
+*.qcow2
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
